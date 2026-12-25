@@ -1,0 +1,17 @@
+{
+  "name": "Siberian Shred",
+  "short_name": "Shred",
+  "description": "An arcade snowboarding run through the mountains of 1986 Russia.",
+  "lang": "en",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#091e2e",
+  "theme_color": "#091e2e",
+  "icons": [
+    { "src": "./app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./app-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

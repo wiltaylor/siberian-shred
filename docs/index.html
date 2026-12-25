@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#091e2e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Siberian Shred">
+  <meta name="description" content="Siberian Shred. Drop from a helicopter, carve through the trees and fight off bears in an original 3D arcade snowboard game set in 1986.">
+  <link rel="icon" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./app-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>Siberian Shred</title>
+  <style>
+    * { box-sizing:border-box }
+    html,body,canvas { margin:0; padding:0; width:100%; height:100%; overflow:hidden; overscroll-behavior:none; touch-action:none }
+    body { color:#ffefd5; background:#0a1e2f; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none }
+    canvas { display:block; outline:0; width:100vw; height:100dvh }
+    #insets { position:fixed; pointer-events:none; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left) }
+    #boot { position:fixed; inset:0; display:grid; place-content:center; justify-items:center; gap:1.1rem; background:#0a1e2f; text-align:center; padding:2rem; font:bold 16px/1.5 monospace; letter-spacing:.1em }
+    #boot img { width:72px }
+    #boot div { width:9rem; height:3px; background:#33465a }
+    #boot i { display:block; width:35%; height:100%; background:#ff4323; animation:slide 0.8s ease-in-out infinite alternate }
+    @keyframes slide { to { transform:translateX(185%) } }
+  </style>
+</head>
+<body>
+  <span id="insets"></span>
+  <canvas id="glcanvas" tabindex="0" role="application" aria-label="Siberian Shred. Enter to start, H for instructions, left and right to choose a course. In a run, use A and D to steer, Space to jump, J to fire, V to drink, Escape to pause."></canvas>
+  <div role="status" id="boot">
+    <img src="./favicon.svg" alt="">SIBERIAN SHRED<div><i></i></div>
+    <noscript>Enable JavaScript to play.</noscript>
+  </div>
+  <script src="./gl.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

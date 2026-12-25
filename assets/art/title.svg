@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 406">
+  <title>Siberian Shred</title>
+  <!-- Hand-lettered on a 96 unit cap height. -->
+  <defs>
+    <path id="s" d="M12 0H64V21H23V36H53L64 47V84L52 96H0V75H41V59H11L0 48V12Z"/>
+    <path id="i" d="M0 0H24V96H0Z"/>
+    <path id="b" fill-rule="evenodd" d="M0 0H54L65 11V39L57 47L66 56V85L55 96H0ZM23 19V37H42V19ZM23 57V77H43V57Z"/>
+    <path id="e" d="M0 0H61V21H24V37H56V57H24V75H61V96H0Z"/>
+    <path id="r" fill-rule="evenodd" d="M0 0H55L66 11V48L55 59L70 96H44L31 62H24V96H0ZM24 20V42H42V20Z"/>
+    <path id="a" fill-rule="evenodd" d="M16 0H56L73 96H48L46 77H26L23 96H0ZM35 20L29 57H43L37 20Z"/>
+    <path id="n" d="M0 0H24L47 50V0H69V96H45L22 46V96H0Z"/>
+    <path id="h" d="M0 0H24V36H43V0H67V96H43V59H24V96H0Z"/>
+    <path id="d" fill-rule="evenodd" d="M0 0H50L67 16V80L50 96H0ZM24 21V75H37L43 69V27L37 21Z"/>
+    <g id="top">
+      <use href="#s"/>
+      <use href="#i" x="71"/>
+      <use href="#b" x="102"/>
+      <use href="#e" x="175"/>
+      <use href="#r" x="243"/>
+      <use href="#i" x="319"/>
+      <use href="#a" x="348"/>
+      <use href="#n" x="426"/>
+    </g>
+    <g id="bottom" transform="translate(0 105) scale(1.4037 1.47)">
+      <use href="#s"/>
+      <use href="#h" x="70"/>
+      <use href="#r" x="143"/>
+      <use href="#e" x="217"/>
+      <use href="#d" x="285"/>
+    </g>
+    <g id="words">
+      <use href="#top"/>
+      <use href="#bottom"/>
+    </g>
+  </defs>
+  <g transform="translate(101 77) rotate(-6) skewX(-16) scale(1.116 1.18)">
+    <g fill="#091929" stroke="#091929" stroke-linejoin="bevel" stroke-width="12">
+      <use href="#words" x="-4" y="10"/>
+      <use href="#words"/>
+    </g>
+    <use href="#top" fill="#987f62" x="-1" y="4"/>
+    <use href="#bottom" fill="#8b221b" x="-1" y="5"/>
+    <use href="#top" fill="#fff2d6"/>
+    <use href="#bottom" fill="#ff4224"/>
+  </g>
+</svg>
